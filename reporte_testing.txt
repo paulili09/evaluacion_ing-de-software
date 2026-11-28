@@ -1,0 +1,18 @@
+Ejecución #3 (Regresión, Seguridad y Rendimiento)
+URL base: http://127.0.0.1:8000
+Rutas detectadas: /, /soluciones/, /proceso/, /nosotros/, /impacto/, /recursos/, /contacto/, /informes/
+-----------------------------------------------------------------
+[APROBADO] CP-CONEX-00 (Conectividad) | 154.18 ms -> Servidor activo (HTTP 200)
+[APROBADO] CP-FUNC-01 (Funcional) | 8.51 ms -> GET / respondió HTTP 200
+[APROBADO] CP-FUNC-02 (Funcional) | 18.25 ms -> GET /soluciones/ respondió HTTP 200
+[APROBADO] CP-FUNC-03 (Funcional) | 21.24 ms -> GET /proceso/ respondió HTTP 200
+[APROBADO] CP-FUNC-04 (Funcional) | 15.77 ms -> GET /nosotros/ respondió HTTP 200
+[APROBADO] CP-FUNC-05 (Funcional) | 17.37 ms -> GET /impacto/ respondió HTTP 200
+[APROBADO] CP-FUNC-06 (Funcional) | 4.82 ms -> GET /recursos/ respondió HTTP 200
+[APROBADO] CP-FUNC-07 (Funcional) | 15.61 ms -> GET /contacto/ respondió HTTP 200
+[APROBADO] CP-FUNC-08 (Funcional) | 54.18 ms -> GET /informes/ respondió HTTP 200
+[APROBADO] CP-SEG-01 (Seguridad) | 24.49 ms -> POST /contacto/ -> HTTP 403 sin traza ni 500 | X-Frame-Options: DENY | X-Content-Type-Options: nosniff
+[APROBADO] CP-REND-01 (Rendimiento) | 16.67 ms -> 20 req a / -> Promedio: 16.67 ms | Máx: 28.65 ms | Fallos: 0
+[APROBADO] CP-REND-02 (Regresión / Rendimiento) | 36.64 ms -> 10 req a /informes/ -> Promedio: 36.64 ms | Máx: 55.35 ms | Fallos: 0
+-----------------------------------------------------------------
+Total -> Aprobados: 12 | Observaciones: 0 | Fallidos: 0
