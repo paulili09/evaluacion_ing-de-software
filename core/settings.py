@@ -32,8 +32,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = 'django-insecure-*3ro#sp5^id1c4p)gn+39d&eqqfhc1t&izwafckw621el4&#we'
 
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = os.getenv('DEBUG', 'False').lower() == 'true'
+# Keep debugging useful locally without exposing Django's debug page on Vercel.
+IS_VERCEL = os.getenv('VERCEL') == '1'
+DEBUG = os.getenv('DEBUG', 'True').lower() == 'true' and not IS_VERCEL
 
 ALLOWED_HOSTS = [
     'localhost',
@@ -46,6 +47,10 @@ ALLOWED_HOSTS = [
 vercel_url = os.getenv('VERCEL_URL')
 if vercel_url and vercel_url not in ALLOWED_HOSTS:
     ALLOWED_HOSTS.append(vercel_url)
+
+vercel_production_url = os.getenv('VERCEL_PROJECT_PRODUCTION_URL')
+if vercel_production_url and vercel_production_url not in ALLOWED_HOSTS:
+    ALLOWED_HOSTS.append(vercel_production_url)
 
 
 # Application definition
@@ -145,7 +150,7 @@ USE_TZ = True
 
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
-STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles_build', 'static')
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles_build')
 
 
 # Email
