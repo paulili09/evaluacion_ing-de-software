@@ -2,17 +2,17 @@ Ejecución #3 (Regresión, Seguridad y Rendimiento)
 URL base: http://127.0.0.1:8000
 Rutas detectadas: /, /soluciones/, /proceso/, /nosotros/, /impacto/, /recursos/, /contacto/, /informes/
 -----------------------------------------------------------------
-[APROBADO] CP-CONEX-00 (Conectividad) | 70.16 ms -> Servidor activo (HTTP 200)
-[APROBADO] CP-FUNC-01 (Funcional) | 5.05 ms -> GET / respondió HTTP 200
-[APROBADO] CP-FUNC-02 (Funcional) | 19.04 ms -> GET /soluciones/ respondió HTTP 200
-[APROBADO] CP-FUNC-03 (Funcional) | 21.14 ms -> GET /proceso/ respondió HTTP 200
-[APROBADO] CP-FUNC-04 (Funcional) | 23.72 ms -> GET /nosotros/ respondió HTTP 200
-[APROBADO] CP-FUNC-05 (Funcional) | 15.80 ms -> GET /impacto/ respondió HTTP 200
-[APROBADO] CP-FUNC-06 (Funcional) | 20.03 ms -> GET /recursos/ respondió HTTP 200
-[APROBADO] CP-FUNC-07 (Funcional) | 34.28 ms -> GET /contacto/ respondió HTTP 200
-[APROBADO] CP-FUNC-08 (Funcional) | 112.35 ms -> GET /informes/ respondió HTTP 200
-[APROBADO] CP-SEG-01 (Seguridad) | 32.17 ms -> POST /contacto/ -> HTTP 403 sin traza ni 500 | X-Frame-Options: DENY | X-Content-Type-Options: nosniff
-[APROBADO] CP-REND-01 (Rendimiento) | 14.38 ms -> 20 req a / -> Promedio: 14.38 ms | Máx: 27.12 ms | Fallos: 0
-[APROBADO] CP-REND-02 (Regresión / Rendimiento) | 26.98 ms -> 10 req a /informes/ -> Promedio: 26.98 ms | Máx: 49.59 ms | Fallos: 0
+[APROBADO] CP-CONEX-00 (Conectividad) | 76.19 ms -> Servidor activo (HTTP 200)
+[APROBADO] CP-FUNC-01 (Funcional) | 10.39 ms -> GET / respondió HTTP 200
+[APROBADO] CP-FUNC-02 (Funcional) | 30.32 ms -> GET /soluciones/ respondió HTTP 200
+[APROBADO] CP-FUNC-03 (Funcional) | 24.98 ms -> GET /proceso/ respondió HTTP 200
+[APROBADO] CP-FUNC-04 (Funcional) | 26.74 ms -> GET /nosotros/ respondió HTTP 200
+[APROBADO] CP-FUNC-05 (Funcional) | 4.26 ms -> GET /impacto/ respondió HTTP 200
+[APROBADO] CP-FUNC-06 (Funcional) | 18.12 ms -> GET /recursos/ respondió HTTP 200
+[APROBADO] CP-FUNC-07 (Funcional) | 35.34 ms -> GET /contacto/ respondió HTTP 200
+[APROBADO] CP-FUNC-08 (Funcional) | 54.55 ms -> GET /informes/ respondió HTTP 200
+[APROBADO] CP-SEG-01 (Seguridad) | 34.82 ms -> POST /contacto/ -> HTTP 403 sin traza ni 500 | X-Frame-Options: DENY | X-Content-Type-Options: nosniff
+[APROBADO] CP-REND-01 (Rendimiento) | 12.05 ms -> 20 req a / -> Promedio: 12.05 ms | Máx: 30.00 ms | Fallos: 0
+[APROBADO] CP-REND-02 (Regresión / Rendimiento) | 26.71 ms -> 10 req a /informes/ -> Promedio: 26.71 ms | Máx: 41.43 ms | Fallos: 0
 -----------------------------------------------------------------
 Total -> Aprobados: 12 | Observaciones: 0 | Fallidos: 0
