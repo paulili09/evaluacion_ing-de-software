@@ -39,10 +39,7 @@ ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
     'vercel.app',
-    'evaluacion-ing-de-software.vercel.app',
-    'evaluacion-ing-de-software-production.up.railway.app',
-    'aluacioning-de-software-xaqy.vercel.app'
-    'evaluacioning-de-software.vercel.app'
+   'evaluacioning-de-software-xaqy.vercel.app'
 ]
 
 
