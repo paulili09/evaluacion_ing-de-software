@@ -41,7 +41,8 @@ ALLOWED_HOSTS = [
     'vercel.app',
     'evaluacion-ing-de-software.vercel.app',
     'evaluacion-ing-de-software-production.up.railway.app',
-    'aluacioning-de-software-xaqy.vercel.app' 
+    'aluacioning-de-software-xaqy.vercel.app'
+    'evaluacioning-de-software.vercel.app'
 ]
 
 
